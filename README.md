@@ -1,2 +1,2 @@
-# trilha-dev-python
-trilha-dev-python aprendizado
+# Trilha-dev python
+Inicio dos trabalhos/estudos de Python no ttrilha-dev
