@@ -1,0 +1,7 @@
+print('_' * 20)
+print(" / \\__")
+print("(    @\\___")
+print(" /         O")
+print("/   (_____/")
+print("/_____/   U")
+print('_' * 20)
